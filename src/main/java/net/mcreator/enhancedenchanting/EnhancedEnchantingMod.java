@@ -56,6 +56,7 @@ public class EnhancedEnchantingMod {
 		EnhancedEnchantingModMobEffects.REGISTRY.register(modEventBus);
 		EnhancedEnchantingModMenus.REGISTRY.register(modEventBus);
 		EnhancedEnchantingModParticleTypes.REGISTRY.register(modEventBus);
+		EnhancedEnchantingModAttributes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

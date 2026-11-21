@@ -10,15 +10,15 @@
             "uniforms": [
                 {
                     "name": "RedMatrix",
-                    "values": [ 0.66, 0.44, 0.44 ]
+                    "values": [ 0.75, 0.0, 0.0 ]
                 },
                 {
                     "name": "GreenMatrix",
-                    "values": [ 0.33, 0.66, 0.33 ]
+                    "values": [ 0.0, 0.75, 0.0 ]
                 },
                 {
                     "name": "BlueMatrix",
-                    "values": [ 0.33, 0.33, 0.66 ]
+                    "values": [ 0.25, 0.25, 1.0 ]
                 }
             ]
         },

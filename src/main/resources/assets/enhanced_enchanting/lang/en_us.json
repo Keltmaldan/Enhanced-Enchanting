@@ -250,5 +250,10 @@
   "gamerule.removeEnchantingTableLimit.description": "remove the enchanting table limit at 30",
   "enchantment.enhanced_enchanting.great_hunger": "Great Hunger",
   "enchantment.enhanced_enchanting.small_stomach": "Small Stomach",
-  "misc.enhanced_enchanting.help": "Find help in my discord server"
+  "misc.enhanced_enchanting.help": "Find help in my discord server",
+  "attribute.enhanced_enchanting.soul_gathering": "Soul Gathering",
+  "enchantment.enhanced_enchanting.soul_protection": "Soul Protection",
+  "attribute.enhanced_enchanting.max_souls": "Max Souls",
+  "enchantment.enhanced_enchanting.soul_gatherer": "Soul Gatherer",
+  "enchantment.enhanced_enchanting.soul_keeper": "Soul Keeper"
 }

@@ -5,6 +5,7 @@ import net.neoforged.fml.ModList;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.item.enchantment.ItemEnchantments;
 import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
@@ -39,15 +40,15 @@ public class EnchantmentRemoverBooksGeneratorProcedure {
 				int lvl = item.getEnchantmentLevel(_enchantHolder);
 				ItemEnchantments.Mutable mutable = new ItemEnchantments.Mutable(ItemEnchantments.EMPTY);
 				mutable.set(_enchantHolder, lvl);
-				if (!_enchantHolder.is(CURSE_TAG) && stringiterator.contains(search)) {
+				if (!((stringiterator).equals(item.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getString("lapis_enchant")) || _enchantHolder.is(CURSE_TAG)) && stringiterator.contains(search)) {
 					i++;
 					to_give = new ItemStack(Items.ENCHANTED_BOOK);
 					to_give.set(DataComponents.STORED_ENCHANTMENTS, mutable.toImmutable());
 					if (i <= 27) {
 						if (entity instanceof Player _player && _player.containerMenu instanceof EnhancedEnchantingModMenus.MenuAccessor _menu) {
-							ItemStack _setstack4 = to_give;
-							_setstack4.setCount(1);
-							_menu.getSlots().get((int) i).set(_setstack4);
+							ItemStack _setstack6 = to_give;
+							_setstack6.setCount(1);
+							_menu.getSlots().get((int) i).set(_setstack6);
 							_player.containerMenu.broadcastChanges();
 						}
 					}

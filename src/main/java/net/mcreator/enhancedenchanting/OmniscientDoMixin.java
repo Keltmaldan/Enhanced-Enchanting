@@ -15,7 +15,10 @@ import net.minecraft.core.registries.Registries;
 import org.spongepowered.asm.mixin.Shadow;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.multiplayer.ClientLevel;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
 
+@OnlyIn(Dist.CLIENT)
 @Mixin(Minecraft.class)
 public abstract class OmniscientDoMixin {
 	@Shadow LocalPlayer player;

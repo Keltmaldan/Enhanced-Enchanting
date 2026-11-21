@@ -106,6 +106,7 @@ public class EnhancedEnchantingModVariables {
 		clone.cold_damages_upgrade = original.cold_damages_upgrade;
 		clone.rollers_active = original.rollers_active;
 		clone.gravity_reverse = original.gravity_reverse;
+		clone.souls = original.souls;
 		if (!event.isWasDeath()) {
 			clone.snowball_angle = original.snowball_angle;
 			clone.ricochet_level = original.ricochet_level;
@@ -321,6 +322,7 @@ public class EnhancedEnchantingModVariables {
 		public double enchantmentRemoverCooldown = 0.0;
 		public boolean gravity_reverse = false;
 		public String seeking = "\u00E7^null^\u00E7";
+		public double souls = 0.0;
 
 		@Override
 		public CompoundTag serializeNBT(HolderLookup.Provider lookupProvider) {
@@ -356,6 +358,7 @@ public class EnhancedEnchantingModVariables {
 			nbt.putDouble("enchantmentRemoverCooldown", enchantmentRemoverCooldown);
 			nbt.putBoolean("gravity_reverse", gravity_reverse);
 			nbt.putString("seeking", seeking);
+			nbt.putDouble("souls", souls);
 			return nbt;
 		}
 
@@ -392,6 +395,7 @@ public class EnhancedEnchantingModVariables {
 			enchantmentRemoverCooldown = nbt.getDouble("enchantmentRemoverCooldown");
 			gravity_reverse = nbt.getBoolean("gravity_reverse");
 			seeking = nbt.getString("seeking");
+			souls = nbt.getDouble("souls");
 		}
 
 		public void markSyncDirty() {

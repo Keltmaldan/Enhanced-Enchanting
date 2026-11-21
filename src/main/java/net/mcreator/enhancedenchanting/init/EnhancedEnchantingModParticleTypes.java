@@ -27,4 +27,5 @@ public class EnhancedEnchantingModParticleTypes {
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> SUN_PARTICLE = REGISTRY.register("sun_particle", () -> new SimpleParticleType(false));
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> MOON_PARTICLE = REGISTRY.register("moon_particle", () -> new SimpleParticleType(false));
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> HEAD_SHOT = REGISTRY.register("head_shot", () -> new SimpleParticleType(false));
+	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> SOUL = REGISTRY.register("soul", () -> new SimpleParticleType(false));
 }

@@ -6,15 +6,15 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.bus.api.Event;
 
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.item.component.CustomData;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.core.component.DataComponents;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.core.particles.SimpleParticleType;
+import net.minecraft.core.BlockPos;
+
+import net.mcreator.enhancedenchanting.network.EnhancedEnchantingModVariables;
+import net.mcreator.enhancedenchanting.init.EnhancedEnchantingModParticleTypes;
+import net.mcreator.enhancedenchanting.init.EnhancedEnchantingModAttributes;
 
 import javax.annotation.Nullable;
 
@@ -23,29 +23,30 @@ public class EntityKilledProcedure {
 	@SubscribeEvent
 	public static void onEntityDeath(LivingDeathEvent event) {
 		if (event.getEntity() != null) {
-			execute(event, event.getEntity().level(), event.getEntity().getX(), event.getEntity().getY(), event.getEntity().getZ(), event.getSource().getEntity());
+			execute(event, event.getEntity().level(), event.getEntity(), event.getSource().getEntity());
 		}
 	}
 
-	public static void execute(LevelAccessor world, double x, double y, double z, Entity sourceentity) {
-		execute(null, world, x, y, z, sourceentity);
+	public static void execute(LevelAccessor world, Entity entity, Entity sourceentity) {
+		execute(null, world, entity, sourceentity);
 	}
 
-	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z, Entity sourceentity) {
-		if (sourceentity == null)
+	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity, Entity sourceentity) {
+		if (entity == null || sourceentity == null)
 			return;
-		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)
-				.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("enhanced_enchanting:soul_catalyst")))) != 0) {
-			if (!((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDouble("souls")
-					+ 1 > (sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)
-							.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("enhanced_enchanting:soul_catalyst")))))) {
-				world.addParticle(ParticleTypes.SCULK_SOUL, x, y, z, 0, 0, 0);
-				{
-					final String _tagName = "souls";
-					final double _tagValue = ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDouble("souls") + 1);
-					CustomData.update(DataComponents.CUSTOM_DATA, (sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY), tag -> tag.putDouble(_tagName, _tagValue));
-				}
-			}
+		double sg = 0;
+		double ms = 0;
+		sg = sourceentity instanceof LivingEntity _livingEntity1 && _livingEntity1.getAttributes().hasAttribute(EnhancedEnchantingModAttributes.SOUL_GATHERING)
+				? _livingEntity1.getAttribute(EnhancedEnchantingModAttributes.SOUL_GATHERING).getValue()
+				: 0;
+		ms = sourceentity instanceof LivingEntity _livingEntity2 && _livingEntity2.getAttributes().hasAttribute(EnhancedEnchantingModAttributes.MAX_SOULS) ? _livingEntity2.getAttribute(EnhancedEnchantingModAttributes.MAX_SOULS).getValue() : 0;
+		if (sg != 0) {
+			var d = sourceentity.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
+			d.souls = Double.min(d.souls + sg, ms);
+			BlockPos pos = entity.blockPosition();
+			if (world instanceof ServerLevel _level)
+				_level.sendParticles((SimpleParticleType) (EnhancedEnchantingModParticleTypes.SOUL.get()), pos.getX(), pos.getY(), pos.getZ(), 5, 1, 1, 1, 0);
+			d.markSyncDirty();
 		}
 	}
 }

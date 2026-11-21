@@ -25,7 +25,7 @@ public class SoulStrenghtMobEffect extends MobEffect {
 		this.withSoundOnAdded(BuiltInRegistries.SOUND_EVENT.get(ResourceLocation.parse("block.soul_sand.break")));
 		this.addAttributeModifier(Attributes.ATTACK_DAMAGE, ResourceLocation.fromNamespaceAndPath(EnhancedEnchantingMod.MODID, "effect.soul_strenght_0"), 0.25, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(EnhancedEnchantingMod.MODID, "effect.soul_strenght_1"), 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_BASE);
-		this.addAttributeModifier(Attributes.JUMP_STRENGTH, ResourceLocation.fromNamespaceAndPath(EnhancedEnchantingMod.MODID, "effect.soul_strenght_2"), 0.5, AttributeModifier.Operation.ADD_MULTIPLIED_BASE);
+		this.addAttributeModifier(Attributes.JUMP_STRENGTH, ResourceLocation.fromNamespaceAndPath(EnhancedEnchantingMod.MODID, "effect.soul_strenght_2"), 0.15, AttributeModifier.Operation.ADD_MULTIPLIED_BASE);
 	}
 
 	@SubscribeEvent

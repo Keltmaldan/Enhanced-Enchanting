@@ -17,5 +17,19 @@
   "slots": [
     "mainhand"
   ],
-  "exclusive_set": []
+  "exclusive_set": [],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.0,
+          "per_level_above_first": 0.0
+        },
+        "attribute": "enhanced_enchanting:soul_gathering",
+        "id": "enhanced_enchanting:enchantment.at_least_one_soul_gathering",
+        "operation": "add_value"
+      }
+    ]
+  }
 }

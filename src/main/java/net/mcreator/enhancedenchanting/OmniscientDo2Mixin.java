@@ -21,7 +21,10 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 import net.minecraft.core.Holder;
 import net.minecraft.world.entity.Entity;
+import net.neoforged.api.distmarker.OnlyIn;
+import net.neoforged.api.distmarker.Dist;
 
+@OnlyIn(Dist.CLIENT)
 @Mixin(Entity.class)
 public abstract class OmniscientDo2Mixin {
 	@Inject(

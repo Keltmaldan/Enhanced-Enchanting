@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.enhanced_enchanting.soul_protection"
+  },
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 3,
+  "max_level": 4,
+  "min_cost": {
+    "base": 20,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 30,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "armor"
+  ],
+  "exclusive_set": [],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.0,
+          "per_level_above_first": 0.0
+        },
+        "attribute": "enhanced_enchanting:soul_gathering",
+        "id": "enhanced_enchanting:enchantment.at_least_one_soul_gathering",
+        "operation": "add_value"
+      }
+    ]
+  }
+}

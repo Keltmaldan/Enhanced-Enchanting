@@ -27,5 +27,6 @@ public class EnhancedEnchantingModParticles {
 		event.registerSpriteSet(EnhancedEnchantingModParticleTypes.SUN_PARTICLE.get(), SunParticleParticle::provider);
 		event.registerSpriteSet(EnhancedEnchantingModParticleTypes.MOON_PARTICLE.get(), MoonParticleParticle::provider);
 		event.registerSpriteSet(EnhancedEnchantingModParticleTypes.HEAD_SHOT.get(), HeadShotParticle::provider);
+		event.registerSpriteSet(EnhancedEnchantingModParticleTypes.SOUL.get(), SoulParticle::provider);
 	}
 }
