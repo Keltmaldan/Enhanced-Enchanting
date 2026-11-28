@@ -14,7 +14,8 @@
     "AnvilMaxEnchLvlRemoverRenderMixin",
     "GreatHungerDoMixin",
     "RemoveEnchantFromConfigMixin",
-    "MaxLevelModifierFromConfigMixin"
+    "MaxLevelModifierFromConfigMixin",
+    "SoulArrowMixinMixin"
   ],
   "client": [],
   "injectors": {

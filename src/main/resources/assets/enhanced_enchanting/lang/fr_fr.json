@@ -251,9 +251,11 @@
   "enchantment.enhanced_enchanting.great_hunger": "Grande faim",
   "enchantment.enhanced_enchanting.small_stomach": "Petit ventre",
   "misc.enhanced_enchanting.help": "Trouvez de l'aide dans mon serveur discord (dispose d'un salon francophone)",
-  "attribute.enhanced_enchanting.soul_gathering": "Soul Gathering",
-  "enchantment.enhanced_enchanting.soul_protection": "Soul Protection",
-  "attribute.enhanced_enchanting.max_souls": "Max Souls",
-  "enchantment.enhanced_enchanting.soul_gatherer": "Soul Gatherer",
-  "enchantment.enhanced_enchanting.soul_keeper": "Soul Keeper"
+  "attribute.enhanced_enchanting.soul_gathering": "Ramassage d'âmes",
+  "enchantment.enhanced_enchanting.soul_protection": "Protection des âmes",
+  "attribute.enhanced_enchanting.max_souls": "Âmes maximum",
+  "enchantment.enhanced_enchanting.soul_gatherer": "Ramasseur d'âmes",
+  "enchantment.enhanced_enchanting.soul_keeper": "Gardien d'âmes",
+  "enchantment.enhanced_enchanting.soul_arrow": "§6꧁Flèches d'âme꧂",
+  "enchantment.enhanced_enchanting.soul_digger": "Creuseur d'âmes"
 }

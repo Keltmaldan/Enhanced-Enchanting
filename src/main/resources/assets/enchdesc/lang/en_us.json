@@ -122,7 +122,12 @@
     "enchantment.enhanced_enchanting.rainbow.desc": "§cR§ea§di§5n§1b§9o§2w",
     "enchantment.enhanced_enchanting.curse_of_lagging.desc": "Causes heavy lag.",
     "enchantment.enhanced_enchanting.mirror.desc": "Reflects part of the damage back to your attacker.",
-    "enchantment.enhanced_enchanting.void_walker.desc": "Let's you walk on the void.",
+    "enchantment.enhanced_enchanting.void_walker.desc": "Let you walk on the void.",
     "enchantment.enhanced_enchanting.great_hunger.desc": "Makes you eat faster.",
-    "enchantment.enhanced_enchanting.small_stomach.desc": "Grants you additional hunger points when eating."
+    "enchantment.enhanced_enchanting.small_stomach.desc": "Grants you additional hunger points when eating.",
+    "enchantment.enhanced_enchanting.soul_protection.desc": "Grants you additional protection at the cost of a few souls.",
+    "enchantment.enhanced_enchanting.soul_gatherer.desc": "Increases the number of souls you gain by killing an entity.",
+    "enchantment.enhanced_enchanting.soul_keeper.desc": "Increases the number of souls you can carry.",
+    "enchantment.enhanced_enchanting.soul_arrow.desc": "Lets you shoot soul arrows that pierce through walls at the cost of a soul.",
+    "enchantment.enhanced_enchanting.soul_digger.desc": "Grants you a soul by digging into a soul sand block."
     }

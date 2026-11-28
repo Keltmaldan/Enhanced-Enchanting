@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.enhanced_enchanting.soul_digger"
+  },
+  "supported_items": "#minecraft:shovels",
+  "weight": 3,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 3,
+  "slots": [
+    "mainhand"
+  ],
+  "exclusive_set": [],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 1.0,
+          "per_level_above_first": 0.0
+        },
+        "attribute": "enhanced_enchanting:soul_gathering",
+        "id": "enhanced_enchanting:enchantment.at_least_one_soul_gathering",
+        "operation": "add_value"
+      }
+    ]
+  }
+}

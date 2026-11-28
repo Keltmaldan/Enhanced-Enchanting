@@ -124,5 +124,10 @@
     "enchantment.enhanced_enchanting.mirror.desc": "Réfléchit une partie des dégâts vers votre agresseur.",
     "enchantment.enhanced_enchanting.void_walker.desc": "Vous permet de marcher dans et sur le vide.",
     "enchantment.enhanced_enchanting.great_hunger.desc": "Vous mangez plus rapidement.",
-    "enchantment.enhanced_enchanting.small_stomach.desc": "Attribue un point de faim en plus quand vous mangez."
+    "enchantment.enhanced_enchanting.small_stomach.desc": "Attribue un point de faim en plus quand vous mangez.",
+    "enchantment.enhanced_enchanting.soul_protection.desc": "Vous donne une protection additionnelle au prix de quelques âmes.",
+    "enchantment.enhanced_enchanting.soul_gatherer.desc": "Augmente le nombre d'âmes que vous obtenez en tuant une entité.",
+    "enchantment.enhanced_enchanting.soul_keeper.desc": "Augmente le nombre d'âmes que vous pouver porter.",
+    "enchantment.enhanced_enchanting.soul_arrow.desc": "Vous permet de tirer des flèches d'âmes qui passent à travers les murs au prix d'une âme.",
+    "enchantment.enhanced_enchanting.soul_digger.desc": "Vous donne une âme en creusant dans un bloc de sable des âmes."
     }

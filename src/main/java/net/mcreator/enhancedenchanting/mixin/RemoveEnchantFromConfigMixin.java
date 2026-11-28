@@ -20,7 +20,6 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
 @Mixin(EnchantmentHelper.class)
 public abstract class RemoveEnchantFromConfigMixin {
 	@ModifyVariable(
-		//method name is looooooooooooooonnnnnnnnnnnnnnng
 		method = "getAvailableEnchantmentResults(ILnet/minecraft/world/item/ItemStack;Ljava/util/stream/Stream;)Ljava/util/List;",
 		at = @At("HEAD"),
 		argsOnly = true,
