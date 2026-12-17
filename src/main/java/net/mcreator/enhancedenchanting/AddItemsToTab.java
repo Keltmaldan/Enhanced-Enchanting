@@ -143,13 +143,13 @@ public abstract class AddItemsToTab {
 		
 		RegistryLookup<Enchantment> enchantments = event.getParameters().holders().lookupOrThrow(Registries.ENCHANTMENT);
 		for (Reference<Enchantment> holder : enchantments.listElements().toList()) {
-                ResourceLocation id = holder.key().location();
-                if (id.getNamespace().equals(EnhancedEnchantingMod.MODID))
-                	for (Category cat : Category.values()) {
-                		if (cat.isEnchantIn(holder))
-                			cat.add(holder);
-                	}
-            }
+             ResourceLocation id = holder.key().location();
+             if (id.getNamespace().equals(EnhancedEnchantingMod.MODID))
+                for (Category cat : Category.values()) {
+                	if (cat.isEnchantIn(holder))
+                		cat.add(holder);
+                }
+        }
 	}
 
 	@SubscribeEvent

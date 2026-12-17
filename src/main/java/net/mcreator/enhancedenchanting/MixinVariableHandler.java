@@ -11,7 +11,7 @@ import java.util.HashMap;
 @EventBusSubscriber
 public class MixinVariableHandler {
 	/*
-		See L29 (red marker) for non-contextual variables
+		See L29 for non-contextual variables
 	*/
 
 	private static final String removeLimit = "removeLimits";

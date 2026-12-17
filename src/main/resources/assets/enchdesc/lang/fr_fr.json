@@ -129,5 +129,7 @@
     "enchantment.enhanced_enchanting.soul_gatherer.desc": "Augmente le nombre d'âmes que vous obtenez en tuant une entité.",
     "enchantment.enhanced_enchanting.soul_keeper.desc": "Augmente le nombre d'âmes que vous pouver porter.",
     "enchantment.enhanced_enchanting.soul_arrow.desc": "Vous permet de tirer des flèches d'âmes qui passent à travers les murs au prix d'une âme.",
-    "enchantment.enhanced_enchanting.soul_digger.desc": "Vous donne une âme en creusant dans un bloc de sable des âmes."
+    "enchantment.enhanced_enchanting.soul_digger.desc": "Vous donne une âme en creusant dans un bloc de sable des âmes.",
+    "enchantment.enhanced_enchanting.fire_walker.desc": "Vous permet de marcher sur la lava comme avec semelles givrantes.",
+    "enchantment.enhanced_enchanting.harvester.desc": "Vous permet de casser instantanément les bloc comme les citrouilles et les pastèques."
     }

@@ -129,5 +129,7 @@
     "enchantment.enhanced_enchanting.soul_gatherer.desc": "Increases the number of souls you gain by killing an entity.",
     "enchantment.enhanced_enchanting.soul_keeper.desc": "Increases the number of souls you can carry.",
     "enchantment.enhanced_enchanting.soul_arrow.desc": "Lets you shoot soul arrows that pierce through walls at the cost of a soul.",
-    "enchantment.enhanced_enchanting.soul_digger.desc": "Grants you a soul by digging into a soul sand block."
+    "enchantment.enhanced_enchanting.soul_digger.desc": "Grants you a soul by digging into a soul sand block.",
+    "enchantment.enhanced_enchanting.fire_walker.desc": "Lets you walk on lava like with frost walker.",
+    "enchantment.enhanced_enchanting.harvester.desc": "Lets you break instantly pumpkins and melons."
     }

@@ -64,7 +64,8 @@ public class EnchantmentModificationReader {
 			anvilCost = Map.of();
 			return;
 		} else if (!Files.exists(testPath) || !Arrays.equals(Files.readAllBytes(testPath), lastUpdate)) {
-			Files.setAttribute(testPath, "dos:hidden", true);
+			if (System.getProperty("os.name").contains("win"))
+				Files.setAttribute(testPath, "dos:hidden", true);
 			Files.write(testPath, lastUpdate);
 		}
 		

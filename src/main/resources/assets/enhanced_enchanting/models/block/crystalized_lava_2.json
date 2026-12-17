@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "enhanced_enchanting:block/frosted_lava_3",
+    "particle": "enhanced_enchanting:block/frosted_lava_0"
+  },
+  "render_type": "translucent"
+}

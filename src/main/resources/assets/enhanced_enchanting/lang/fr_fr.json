@@ -257,5 +257,8 @@
   "enchantment.enhanced_enchanting.soul_gatherer": "Ramasseur d'âmes",
   "enchantment.enhanced_enchanting.soul_keeper": "Gardien d'âmes",
   "enchantment.enhanced_enchanting.soul_arrow": "§6꧁Flèches d'âme꧂",
-  "enchantment.enhanced_enchanting.soul_digger": "Creuseur d'âmes"
+  "enchantment.enhanced_enchanting.soul_digger": "Creuseur d'âmes",
+  "enchantment.enhanced_enchanting.lava_walker": "Semelle de lave",
+  "block.enhanced_enchanting.crystalized_lava": "Lave cristalisée",
+  "enchantment.enhanced_enchanting.harvester": "Récolteur"
 }

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "enhanced_enchanting:lava_walker",
     "enhanced_enchanting:seeking",
     "enhanced_enchanting:soul_digger",
     "enhanced_enchanting:void_walker",

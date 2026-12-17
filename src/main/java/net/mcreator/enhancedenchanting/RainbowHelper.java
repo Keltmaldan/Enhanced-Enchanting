@@ -33,7 +33,7 @@ public class RainbowHelper {
 			stack.set(DataComponents.DYED_COLOR, new DyedItemColor(level.getRandom().nextInt(0x1000000), true));
 	}
 	@SubscribeEvent
-	public static void forWolf(Pre event) {
+	public static void forOthers(Pre event) {
 		if (event.getEntity() instanceof Wolf wolf && wolf.hasArmor() && wolf.tickCount % 20 == 0 && !wolf.level().isClientSide())
 		execute(wolf.level(), wolf, wolf.getBodyArmorItem());	
 		else if (event.getEntity() instanceof ArmorStand armorstand && armorstand.tickCount % 20 == 0 && !armorstand.level().isClientSide()) {
