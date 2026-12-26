@@ -261,5 +261,7 @@
   "enchantment.enhanced_enchanting.lava_walker": "Semelle de lave",
   "block.enhanced_enchanting.crystalized_lava": "Lave cristalisée",
   "enchantment.enhanced_enchanting.harvester": "Récolteur",
-  "enchantment.enhanced_enchanting.miner_mind": "Esprit du mineur"
+  "enchantment.enhanced_enchanting.miner_mind": "Esprit du mineur",
+  "attribute.enhanced_enchanting.soul_regen": "Régeneration des âmes",
+  "enchantment.enhanced_enchanting.soul_regeneration": "Régeneration des âmes"
 }

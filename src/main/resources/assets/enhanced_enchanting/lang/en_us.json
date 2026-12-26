@@ -261,5 +261,7 @@
   "enchantment.enhanced_enchanting.lava_walker": "Lava Walker",
   "block.enhanced_enchanting.crystalized_lava": "Crystalized Lava",
   "enchantment.enhanced_enchanting.harvester": "Harvester",
-  "enchantment.enhanced_enchanting.miner_mind": "Miner Mind"
+  "enchantment.enhanced_enchanting.miner_mind": "Miner Mind",
+  "attribute.enhanced_enchanting.soul_regen": "Soul Regen",
+  "enchantment.enhanced_enchanting.soul_regeneration": "Soul Regeneration"
 }

@@ -21,10 +21,12 @@ public class EnhancedEnchantingModAttributes {
 	public static final DeferredRegister<Attribute> REGISTRY = DeferredRegister.create(BuiltInRegistries.ATTRIBUTE, EnhancedEnchantingMod.MODID);
 	public static final DeferredHolder<Attribute, Attribute> SOUL_GATHERING = REGISTRY.register("soul_gathering", () -> new RangedAttribute("attribute.enhanced_enchanting.soul_gathering", 0d, 0d, 10d).setSyncable(true));
 	public static final DeferredHolder<Attribute, Attribute> MAX_SOULS = REGISTRY.register("max_souls", () -> new RangedAttribute("attribute.enhanced_enchanting.max_souls", 10d, 0d, 64d).setSyncable(true));
+	public static final DeferredHolder<Attribute, Attribute> SOUL_REGEN = REGISTRY.register("soul_regen", () -> new RangedAttribute("attribute.enhanced_enchanting.soul_regen", 0d, 0d, 255d).setSyncable(true));
 
 	@SubscribeEvent
 	public static void addAttributes(EntityAttributeModificationEvent event) {
 		event.add(EntityType.PLAYER, SOUL_GATHERING);
 		event.add(EntityType.PLAYER, MAX_SOULS);
+		event.add(EntityType.PLAYER, SOUL_REGEN);
 	}
 }

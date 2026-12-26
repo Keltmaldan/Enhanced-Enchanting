@@ -1,0 +1,35 @@
+{
+  "description": {
+    "translate": "enchantment.enhanced_enchanting.soul_regeneration"
+  },
+  "supported_items": "#minecraft:enchantable/equippable",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 35,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 55,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "armor"
+  ],
+  "exclusive_set": [],
+  "effects": {
+  	"minecraft:attributes": [
+		{
+			"amount": {
+            "type": "minecraft:linear",
+            "base": 1.0,
+            "per_level_above_first": 0.5
+        },
+        "attribute": "enhanced_enchanting:soul_regen",
+        "id": "enhanced_enchanting:enchantment.soul_regeneration",
+        "operation": "add_value"
+		}
+  	]
+  }
+}

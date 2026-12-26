@@ -132,5 +132,6 @@
     "enchantment.enhanced_enchanting.soul_digger.desc": "Vous donne une âme en creusant dans un bloc de sable des âmes.",
     "enchantment.enhanced_enchanting.fire_walker.desc": "Vous permet de marcher sur la lava comme avec semelles givrantes.",
     "enchantment.enhanced_enchanting.harvester.desc": "Vous permet de casser instantanément les bloc comme les citrouilles et les pastèques.",
-    "enchantment.enhanced_enchanting.miner_mind.desc": "Vous fait prendre automatiquement l'outil correcte pour le bloque que vous brisez."
+    "enchantment.enhanced_enchanting.miner_mind.desc": "Vous fait prendre automatiquement l'outil correcte pour le bloque que vous brisez.",
+    "enchantment.enhanced_enchanting.soul_regeneration.desc": "Vous donne des âmes automatiquement."
     }

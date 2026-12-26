@@ -132,5 +132,6 @@
     "enchantment.enhanced_enchanting.soul_digger.desc": "Grants you a soul by digging into a soul sand block.",
     "enchantment.enhanced_enchanting.fire_walker.desc": "Lets you walk on lava just like frost walker.",
     "enchantment.enhanced_enchanting.harvester.desc": "Lets you instantly break pumpkins and melons.",
-    "enchantment.enhanced_enchanting.miner_mind.desc": "Switches automatically to the correct tool when breaking a block."
+    "enchantment.enhanced_enchanting.miner_mind.desc": "Switches automatically to the correct tool when breaking a block.",
+    "enchantment.enhanced_enchanting.soul_regeneration.desc": "Grants you automatically souls."
     }
