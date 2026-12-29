@@ -16,6 +16,7 @@ public class EnhancedEnchantingModGameRules {
 	public static GameRules.Key<GameRules.IntegerValue> ENCHANTMENT_UPGRADER_MAX_LEVEL;
 	public static GameRules.Key<GameRules.BooleanValue> DISABLE_FLASHES_FROM_ENHANCED_ENCHANTING;
 	public static GameRules.Key<GameRules.BooleanValue> REMOVE_ENCHANTING_TABLE_LIMIT;
+	public static GameRules.Key<GameRules.IntegerValue> BLOOD_THIRST_THRESHOLD;
 
 	@SubscribeEvent
 	public static void registerGameRules(FMLCommonSetupEvent event) {
@@ -24,5 +25,6 @@ public class EnhancedEnchantingModGameRules {
 		ENCHANTMENT_UPGRADER_MAX_LEVEL = GameRules.register("enchantmentUpgraderMaxLevel", GameRules.Category.MISC, GameRules.IntegerValue.create(74));
 		DISABLE_FLASHES_FROM_ENHANCED_ENCHANTING = GameRules.register("disableFlashesFromEnhancedEnchanting", GameRules.Category.PLAYER, GameRules.BooleanValue.create(false));
 		REMOVE_ENCHANTING_TABLE_LIMIT = GameRules.register("removeEnchantingTableLimit", GameRules.Category.MISC, GameRules.BooleanValue.create(true));
+		BLOOD_THIRST_THRESHOLD = GameRules.register("bloodThirstThreshold", GameRules.Category.PLAYER, GameRules.IntegerValue.create(3));
 	}
 }

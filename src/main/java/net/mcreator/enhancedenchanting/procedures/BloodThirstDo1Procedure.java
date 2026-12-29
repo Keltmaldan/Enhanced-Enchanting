@@ -15,6 +15,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.core.component.DataComponents;
 
+import net.mcreator.enhancedenchanting.init.EnhancedEnchantingModGameRules;
+
 import javax.annotation.Nullable;
 
 @EventBusSubscriber
@@ -37,7 +39,9 @@ public class BloodThirstDo1Procedure {
 				.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("enhanced_enchanting:blood_thirst")))) != 0) {
 			{
 				final String _tagName = "blood_thirst_factor";
-				final double _tagValue = ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDouble("blood_thirst_factor") + 0.1);
+				final double _tagValue = Math.min((world.getLevelData().getGameRules().getInt(EnhancedEnchantingModGameRules.BLOOD_THIRST_THRESHOLD)),
+						(sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY).copyTag().getDouble("blood_thirst_factor")
+								+ 0.1 * (1 - (sourceentity instanceof LivingEntity _livEnt ? _livEnt.attackAnim : 0)));
 				CustomData.update(DataComponents.CUSTOM_DATA, (sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY), tag -> tag.putDouble(_tagName, _tagValue));
 			}
 			if (event instanceof LivingIncomingDamageEvent _event) {

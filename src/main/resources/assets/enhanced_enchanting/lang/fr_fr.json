@@ -263,5 +263,7 @@
   "enchantment.enhanced_enchanting.harvester": "Récolteur",
   "enchantment.enhanced_enchanting.miner_mind": "Esprit du mineur",
   "attribute.enhanced_enchanting.soul_regen": "Régeneration des âmes",
-  "enchantment.enhanced_enchanting.soul_regeneration": "Régeneration des âmes"
+  "enchantment.enhanced_enchanting.soul_regeneration": "Régeneration des âmes",
+  "gamerule.bloodThirstThreshold": "Blood Thirst Threshold",
+  "gamerule.bloodThirstThreshold.description": "the max multiplier for the Blood Thirst enchantment"
 }

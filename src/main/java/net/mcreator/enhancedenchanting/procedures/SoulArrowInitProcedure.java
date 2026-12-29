@@ -45,15 +45,15 @@ public class SoulArrowInitProcedure {
 			if (shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES).souls < 1) {
 				return;
 			}
-			entity.setNoGravity(true);
-			{
-				EnhancedEnchantingModVariables.PlayerVariables _vars = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
-				_vars.souls = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES).souls - 1;
-				_vars.markSyncDirty();
-			}
 			if ((shooter instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse("minecraft:enchantable/distance")))) {
 				if ((shooter instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)
 						.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("enhanced_enchanting:soul_arrow")))) != 0) {
+					{
+						EnhancedEnchantingModVariables.PlayerVariables _vars = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
+						_vars.souls = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES).souls - 1;
+						_vars.markSyncDirty();
+					}
+					entity.setNoGravity(true);
 					{
 						EnhancedEnchantingModVariables.PlayerVariables _vars = entity.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
 						_vars.isSoulArrow = true;
@@ -69,6 +69,12 @@ public class SoulArrowInitProcedure {
 			} else if ((shooter instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY).is(ItemTags.create(ResourceLocation.parse("minecraft:enchantable/distance")))) {
 				if ((shooter instanceof LivingEntity _livEnt ? _livEnt.getOffhandItem() : ItemStack.EMPTY)
 						.getEnchantmentLevel(world.registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ResourceKey.create(Registries.ENCHANTMENT, ResourceLocation.parse("enhanced_enchanting:soul_arrow")))) != 0) {
+					{
+						EnhancedEnchantingModVariables.PlayerVariables _vars = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
+						_vars.souls = shooter.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES).souls - 1;
+						_vars.markSyncDirty();
+					}
+					entity.setNoGravity(true);
 					{
 						EnhancedEnchantingModVariables.PlayerVariables _vars = entity.getData(EnhancedEnchantingModVariables.PLAYER_VARIABLES);
 						_vars.isSoulArrow = true;
